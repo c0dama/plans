@@ -1,0 +1,1258 @@
+{
+  "id": "plan_1796737056185",
+  "name": "new plan",
+  "type": "weekly",
+  "startDate": "",
+  "dayOrder": [
+    "day 1",
+    "day 2"
+  ],
+  "weeks": {
+    "1": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "75"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "35"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "5",
+          "kg": "80"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "5",
+          "kg": "32.5"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "75"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "5",
+          "kg": "32.5"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "2": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "82.5"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "38.5"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "5",
+          "kg": "85"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "5",
+          "kg": "33.75"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "82.5"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "5",
+          "kg": "33.75"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "3": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "90"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "42"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "5",
+          "kg": "90"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "5",
+          "kg": "36.25"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "5",
+          "kg": "90"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "5",
+          "kg": "36.25"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "4": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "OHP",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Bench Press",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "0",
+          "repeats": "1",
+          "duration": "0",
+          "load": "0"
+        }
+      ]
+    },
+    "5": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "97.5"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "45.5"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "3",
+          "kg": "90"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "3",
+          "kg": "36.25"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "97.5"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "3",
+          "kg": "36.25"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "6": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "105"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "49"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "3",
+          "kg": "95"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "3",
+          "kg": "37.5"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "105"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "3",
+          "kg": "37.5"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "7": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "112.5"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "52.5"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "3",
+          "kg": "100"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "3",
+          "kg": "40"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "3",
+          "kg": "112.5"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "3",
+          "kg": "40"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "8": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "OHP",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Bench Press",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "0",
+          "repeats": "1",
+          "duration": "0",
+          "load": "0"
+        }
+      ]
+    },
+    "9": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "1",
+          "kg": "120"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "1",
+          "kg": "56"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "1",
+          "kg": "100"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "1",
+          "kg": "40"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "5",
+          "reps": "1",
+          "kg": "120"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "5",
+          "reps": "1",
+          "kg": "40"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "10": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "1",
+          "kg": "127.5"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "1",
+          "kg": "59.5"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "1",
+          "kg": "105"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "1",
+          "kg": "42.5"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "3",
+          "reps": "1",
+          "kg": "127.5"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "3",
+          "reps": "1",
+          "kg": "42.5"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "11": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "1",
+          "reps": "1",
+          "kg": "135"
+        },
+        {
+          "name": "OHP",
+          "prog": "prog_1789907619204",
+          "sets": "1",
+          "reps": "1",
+          "kg": "63"
+        },
+        {
+          "name": "Bench Press",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "1",
+          "kg": "110"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "1",
+          "kg": "43.75"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "prog": "prog_1789907619204",
+          "sets": "1",
+          "reps": "1",
+          "kg": "135"
+        },
+        {
+          "name": "Hamstring Curl",
+          "prog": "wave",
+          "sets": "1",
+          "reps": "1",
+          "kg": "43.75"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "3",
+          "repeats": "6",
+          "duration": "10",
+          "rest": "120",
+          "load": "0"
+        }
+      ]
+    },
+    "12": {
+      "day 1": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "OHP",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Bench Press",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Pull-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        }
+      ],
+      "day 2": [
+        {
+          "name": "Squat back",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": "0",
+          "reps": "0",
+          "kg": "0"
+        },
+        {
+          "name": "Ring Muscle-Ups",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "dips narrow",
+          "prog": "prog_1792944397826",
+          "repTrack": true,
+          "sets": "3"
+        },
+        {
+          "name": "One-Arm lock-off",
+          "prog": "prog_1796736795408",
+          "type": "hangboard",
+          "sets": "0",
+          "repeats": "1",
+          "duration": "0",
+          "load": "0"
+        }
+      ]
+    }
+  },
+  "altGroups": {},
+  "templateId": "plan_1795441357465",
+  "createdAt": "2026-12-08T13:37:36.185Z",
+  "progressions": [
+    {
+      "id": "wave",
+      "name": "Wave",
+      "builtIn": true,
+      "startPct": 0.8,
+      "increment": 0.05,
+      "restTime": 180,
+      "weeks": [
+        {
+          "sets": 5,
+          "reps": 5,
+          "pctOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 5,
+          "pctOffset": 0.05
+        },
+        {
+          "sets": 1,
+          "reps": 5,
+          "pctOffset": 0.1
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        },
+        {
+          "sets": 5,
+          "reps": 3,
+          "pctOffset": 0.05
+        },
+        {
+          "sets": 3,
+          "reps": 3,
+          "pctOffset": 0.1
+        },
+        {
+          "sets": 1,
+          "reps": 3,
+          "pctOffset": 0.15
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        },
+        {
+          "sets": 5,
+          "reps": 1,
+          "pctOffset": 0.1
+        },
+        {
+          "sets": 3,
+          "reps": 1,
+          "pctOffset": 0.15
+        },
+        {
+          "sets": 1,
+          "reps": 1,
+          "pctOffset": 0.2
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        }
+      ]
+    },
+    {
+      "id": "prog_1789907619204",
+      "name": "Maintainwave",
+      "builtIn": false,
+      "startPct": 0.5,
+      "increment": 0.05,
+      "weeks": [
+        {
+          "sets": 5,
+          "reps": 5,
+          "pctOffset": 0
+        },
+        {
+          "sets": 5,
+          "reps": 5,
+          "pctOffset": 0.05
+        },
+        {
+          "sets": 5,
+          "reps": 5,
+          "pctOffset": 0.1
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 3,
+          "pctOffset": 0.1
+        },
+        {
+          "sets": 3,
+          "reps": 3,
+          "pctOffset": 0.15
+        },
+        {
+          "sets": 3,
+          "reps": 3,
+          "pctOffset": 0.2
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        },
+        {
+          "sets": 5,
+          "reps": 1,
+          "pctOffset": 0.2
+        },
+        {
+          "sets": 3,
+          "reps": 1,
+          "pctOffset": 0.25
+        },
+        {
+          "sets": 1,
+          "reps": 1,
+          "pctOffset": 0.3
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "pctOffset": 0
+        }
+      ],
+      "restTime": 120,
+      "roundTo": 0.01
+    },
+    {
+      "id": "prog_1792944397826",
+      "name": "Rep Tracker",
+      "builtIn": false,
+      "repTrack": true,
+      "sets": 3,
+      "restTime": 150
+    },
+    {
+      "id": "prog_1796736795408",
+      "name": "ring-lockoff",
+      "builtIn": false,
+      "hangboard": true,
+      "startPct": 0.85,
+      "increment": 0.05,
+      "defaultDuration": 10,
+      "defaultRest": 120,
+      "defaultRepeats": 6,
+      "weeks": [
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        }
+      ],
+      "defaultRepRest": 5
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_seed_2",
+      "type": "lift",
+      "name": "Bench Press",
+      "orm": 100,
+      "date": "2026-11-23",
+      "bodypart": "upper",
+      "pushpull": "push",
+      "part": "chest",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "push",
+        "part": "chest"
+      }
+    },
+    {
+      "id": "ex_seed_10",
+      "type": "lift",
+      "name": "dips narrow",
+      "orm": 35,
+      "date": "2025-09-07",
+      "bodypart": "upper",
+      "pushpull": "push",
+      "part": "chest",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "push",
+        "part": "chest"
+      }
+    },
+    {
+      "id": "ex_seed_14",
+      "type": "lift",
+      "name": "Hamstring Curl",
+      "orm": 40,
+      "date": "2025-09-03",
+      "bodypart": "lower",
+      "pushpull": "legs",
+      "part": "legs",
+      "tags": {
+        "bodypart": "lower",
+        "pushpull": "legs",
+        "part": "legs"
+      }
+    },
+    {
+      "id": "ex_seed_28",
+      "type": "lift",
+      "name": "OHP",
+      "orm": 70,
+      "date": "2025-09-04",
+      "bodypart": "upper",
+      "pushpull": "push",
+      "part": "shoulders",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "push",
+        "part": "shoulders"
+      }
+    },
+    {
+      "id": "ex_seed_39",
+      "type": "lift",
+      "name": "Squat back",
+      "orm": 150,
+      "date": "2025-12-12",
+      "bodypart": "lower",
+      "pushpull": "legs",
+      "part": "legs",
+      "tags": {
+        "bodypart": "lower",
+        "pushpull": "legs",
+        "part": "legs"
+      }
+    },
+    {
+      "id": "ex_1792944692150",
+      "name": "Pull-Ups",
+      "orm": 0,
+      "date": "",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "pull",
+        "part": "back"
+      },
+      "type": "lift"
+    },
+    {
+      "id": "ex_1795439910166",
+      "name": "Ring Muscle-Ups",
+      "orm": 0,
+      "date": "",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "pull",
+        "part": "back"
+      },
+      "type": "lift"
+    },
+    {
+      "id": "ex_1795439973768",
+      "name": "One-Arm lock-off",
+      "orm": 0,
+      "date": "",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "pull",
+        "part": "fingers"
+      },
+      "type": "hangboard"
+    }
+  ],
+  "categories": [
+    {
+      "id": "bodypart",
+      "label": "Bodypart"
+    },
+    {
+      "id": "pushpull",
+      "label": "Push/Pull"
+    },
+    {
+      "id": "part",
+      "label": "Part"
+    }
+  ]
+}
