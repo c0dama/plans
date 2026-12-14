@@ -80,7 +80,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -156,7 +157,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -232,7 +234,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -301,7 +304,8 @@
           "sets": "0",
           "repeats": "1",
           "duration": "0",
-          "load": "0"
+          "load": "0",
+          "repRest": "0"
         }
       ]
     },
@@ -377,7 +381,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -453,7 +458,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -529,7 +535,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -598,7 +605,8 @@
           "sets": "0",
           "repeats": "1",
           "duration": "0",
-          "load": "0"
+          "load": "0",
+          "repRest": "0"
         }
       ]
     },
@@ -674,7 +682,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -750,7 +759,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -826,7 +836,8 @@
           "repeats": "6",
           "duration": "10",
           "rest": "120",
-          "load": "0"
+          "load": "0",
+          "repRest": "5"
         }
       ]
     },
@@ -895,7 +906,8 @@
           "sets": "0",
           "repeats": "1",
           "duration": "0",
-          "load": "0"
+          "load": "0",
+          "repRest": "0"
         }
       ]
     }
