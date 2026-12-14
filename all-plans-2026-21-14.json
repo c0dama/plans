@@ -1,6 +1,6 @@
 {
   "_type": "client_plans_bundle",
-  "_exported": "2026-11-23T13:42:57.535Z",
+  "_exported": "2026-12-14T05:50:08.998Z",
   "clientId": "cl_1777931230543",
   "clientName": "Caspar",
   "plans": [
@@ -1686,7 +1686,7 @@
       }
     },
     {
-      "id": "plan_1795441363326",
+      "id": "plan_1796737056185",
       "name": "new plan",
       "type": "weekly",
       "startDate": "",
@@ -1754,16 +1754,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -1826,16 +1831,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -1898,16 +1908,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -1964,16 +1979,20 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "0",
+              "repeats": "1",
+              "duration": "0",
+              "load": "0",
+              "repRest": "0"
             }
           ]
         },
@@ -2036,16 +2055,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2108,16 +2132,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2180,16 +2209,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2246,16 +2280,20 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "0",
+              "repeats": "1",
+              "duration": "0",
+              "load": "0",
+              "repRest": "0"
             }
           ]
         },
@@ -2318,16 +2356,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2390,16 +2433,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2462,16 +2510,21 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "3",
+              "repeats": "6",
+              "duration": "10",
+              "rest": "120",
+              "load": "0",
+              "repRest": "5"
             }
           ]
         },
@@ -2528,25 +2581,29 @@
               "sets": "3"
             },
             {
-              "name": "One-Arm block",
+              "name": "dips narrow",
               "prog": "prog_1792944397826",
               "repTrack": true,
               "sets": "3"
             },
             {
-              "name": "dips narrow",
-              "prog": "prog_1792944397826",
-              "repTrack": true,
-              "sets": "3"
+              "name": "One-Arm lock-off",
+              "prog": "prog_1796736795408",
+              "type": "hangboard",
+              "sets": "0",
+              "repeats": "1",
+              "duration": "0",
+              "load": "0",
+              "repRest": "0"
             }
           ]
         }
       },
       "altGroups": {},
       "templateId": "plan_1795441357465",
-      "createdAt": "2026-11-23T13:42:43.326Z",
+      "createdAt": "2026-12-08T13:37:36.185Z",
       "_meta": {
-        "color": "#ff9f40"
+        "color": "#00d4ff"
       }
     }
   ],
@@ -2840,6 +2897,80 @@
       "repTrack": true,
       "sets": 3,
       "restTime": 150
+    },
+    {
+      "id": "prog_1796736795408",
+      "name": "ring-lockoff",
+      "builtIn": false,
+      "hangboard": true,
+      "startPct": 0.85,
+      "increment": 0.05,
+      "defaultDuration": 10,
+      "defaultRest": 120,
+      "defaultRepeats": 6,
+      "weeks": [
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 3,
+          "reps": 6,
+          "loadOffset": 0
+        },
+        {
+          "sets": 0,
+          "reps": 0,
+          "loadOffset": 0
+        }
+      ],
+      "defaultRepRest": 5
     }
   ],
   "exercises": [
@@ -2931,18 +3062,6 @@
       "type": "lift"
     },
     {
-      "id": "ex_1792945015983",
-      "name": "One-Arm block",
-      "orm": 0,
-      "date": "",
-      "tags": {
-        "bodypart": "upper",
-        "pushpull": "pull",
-        "part": "arms"
-      },
-      "type": "lift"
-    },
-    {
       "id": "ex_1795439910166",
       "name": "Ring Muscle-Ups",
       "orm": 0,
@@ -2953,6 +3072,18 @@
         "part": "back"
       },
       "type": "lift"
+    },
+    {
+      "id": "ex_1795439973768",
+      "name": "One-Arm lock-off",
+      "orm": 0,
+      "date": "",
+      "tags": {
+        "bodypart": "upper",
+        "pushpull": "pull",
+        "part": "fingers"
+      },
+      "type": "hangboard"
     }
   ],
   "categories": [
